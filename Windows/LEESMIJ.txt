@@ -1,0 +1,8 @@
+Dual Vca - VST3 voor Windows 10/11 (64-bit)
+
+1. Sluit je DAW.
+2. Kopieer de hele map "Dual Vca.vst3" naar:
+   C:\Program Files\Common Files\VST3
+3. Start je DAW en laat hem opnieuw naar plugins scannen.
+
+De plugin is niet digitaal ondertekend. Windows kan daarom een waarschuwing geven.
