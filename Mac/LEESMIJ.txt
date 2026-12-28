@@ -1,0 +1,17 @@
+Dual Vca - VST3 en AU voor macOS 11 of nieuwer (Apple Silicon en Intel)
+
+1. Sluit je DAW.
+2. Klik in Finder op Ga > Ga naar map en open:
+   ~/Library/Audio/Plug-Ins
+3. Kopieer:
+   "Dual Vca.vst3"       naar de map VST3        (Ableton, FL Studio, Cubase, ...)
+   "Dual Vca.component"  naar de map Components  (Logic, GarageBand)
+4. De plugin is niet door Apple goedgekeurd, dus macOS blokkeert hem
+   waarschijnlijk. Vertrouw je de afzender, open dan Terminal en voer uit:
+
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Dual Vca.vst3"
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Dual Vca.component"
+
+   Dit haalt de blokkade alleen voor deze plugin weg. Gebruik je maar een van
+   de twee, dan geeft de andere regel een melding die je kunt negeren.
+5. Start je DAW en laat hem opnieuw naar plugins scannen.
